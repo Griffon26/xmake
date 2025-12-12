@@ -1821,7 +1821,7 @@ function interpreter:api_builtin_includes(...)
             end
         end
         if not found then
-            utils.warning("includes(\"%s\") cannot find any files!", subpath)
+            utils.warning("%s: includes(\"%s\") cannot find any files!", curfile, subpath)
         end
     end
 
